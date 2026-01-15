@@ -3,7 +3,7 @@ import { ArrowUpRight, Calendar } from "lucide-react"
 
 const experiences = [
   {
-    period: "2023 — PRESENT",
+    period: "October 2023 — October 2025",
     title: "Software Engineer I",
     company: "Tsukiden Global Solutions Inc",
     location: "Ortigas",
