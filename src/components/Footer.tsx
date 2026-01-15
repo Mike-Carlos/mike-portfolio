@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react"
+import { Linkedin, Mail } from "lucide-react"
 
 export default function Footer() {
   return (
@@ -8,6 +8,7 @@ export default function Footer() {
           <p className="text-muted-foreground text-sm">Designed & Built by Mike Carlos Daya</p>
 
           <div className="flex items-center gap-6">
+            {/* 
             <a
               href="https://github.com"
               target="_blank"
@@ -16,6 +17,7 @@ export default function Footer() {
             >
               <Github size={18} />
             </a>
+            */}
             <a
               href="https://linkedin.com"
               target="_blank"
@@ -24,7 +26,10 @@ export default function Footer() {
             >
               <Linkedin size={18} />
             </a>
-            <a href="mailto:mikeedaya@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mikeedaya@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors">
               <Mail size={18} />
             </a>
           </div>

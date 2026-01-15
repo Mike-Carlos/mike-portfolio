@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { Menu, X, Github, Linkedin, Mail } from "lucide-react"
+import { Menu, X, Linkedin, Mail } from "lucide-react"
 
 const navItems = [
   { label: "ABOUT", href: "#about" },
@@ -77,6 +77,7 @@ export default function Navigation() {
 
           {/* Social Icons */}
           <div className="hidden md:flex items-center gap-4">
+            {/* 
             <a
               href="https://github.com"
               target="_blank"
@@ -85,6 +86,7 @@ export default function Navigation() {
             >
               <Github size={18} />
             </a>
+            */}
             <a
               href="https://linkedin.com"
               target="_blank"
@@ -93,7 +95,7 @@ export default function Navigation() {
             >
               <Linkedin size={18} />
             </a>
-            <a href="mailto:mikeedaya@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mikeedaya@gmail.com&su=Hello%20Mike&body=Hi%20Mike,%0A%0AI%20would%20like%20to%20connect%20with%20you.">
               <Mail size={18} />
             </a>
           </div>

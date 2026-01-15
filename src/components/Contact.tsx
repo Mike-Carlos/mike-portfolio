@@ -50,7 +50,9 @@ export default function Contact() {
           >
             <div className="inline-flex items-center gap-4 p-2 bg-card border border-border rounded-xl mb-8">
               <a
-                href="mailto:mikeedaya@gmail.com"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=mikeedaya@gmail.com&su=Hello%20Mike&body=Hi%20Mike,%0A%0AI%20would%20like%20to%20connect%20with%20you."
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:bg-primary/90 transition-colors"
               >
                 <Mail size={18} />
@@ -76,7 +78,7 @@ export default function Contact() {
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
             >
               <Phone size={16} />
-              <span className="text-sm">+63 906-749-3893</span>
+              <span className="text-sm">+63 991-692-3523</span>
             </a>
             <div className="flex items-center gap-2 text-muted-foreground">
               <MapPin size={16} />

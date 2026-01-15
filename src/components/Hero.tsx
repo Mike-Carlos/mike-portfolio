@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import { ArrowDown, Mail, MapPin, Download } from "lucide-react"
 
-const roles = ["Software Engineer", "Full Stack Developer", "React Specialist", "Problem Solver"]
+const roles = ["Software Engineer", "Full Stack Developer", "Logical Thinker", "Problem Solver"]
 
 export default function Hero() {
   const [currentRole, setCurrentRole] = useState(0)
@@ -61,8 +61,11 @@ export default function Hero() {
               </div>
 
               <p className="text-muted-foreground text-lg leading-relaxed max-w-md animate-slide-up animation-delay-600">
-                I build <span className="text-foreground font-medium">accessible</span>, pixel-perfect digital
-                experiences for the web. Currently crafting enterprise applications at Tsukiden Global Solutions.
+              I build reliable and user-focused web applications with experience across both
+              <span className="text-foreground font-medium"> frontend </span>
+              and
+              <span className="text-foreground font-medium"> backend </span>
+              development. I focus on writing clean, efficient code and creating solutions that are accessible, scalable, and well-engineered.
               </p>
 
               <div className="flex items-center gap-2 text-muted-foreground text-sm animate-slide-up animation-delay-600">
@@ -73,14 +76,18 @@ export default function Hero() {
               {/* CTA Buttons */}
               <div className="flex flex-wrap gap-4 pt-4 animate-slide-up animation-delay-600">
                 <a
-                  href="mailto:mikeedaya@gmail.com"
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=mikeedaya@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:bg-primary/90 transition-all hover:gap-3"
                 >
                   <Mail size={18} />
                   <span>Get in Touch</span>
                 </a>
                 <a
-                  href="#experience"
+                   href="/Mike_Carlos_Daya_Resume.pdf"
+                   download
+                   target="_blank"
                   className="group flex items-center gap-2 px-6 py-3 border border-border text-foreground font-medium rounded-lg hover:border-primary hover:text-primary transition-all"
                 >
                   <Download size={18} />
